@@ -189,6 +189,31 @@ npm test
 
 The primary objective of Sweety is to provide a simple, secure, and user-friendly platform for managing blood glucose records. The application allows users to maintain their reading history, monitor glucose measurements, and generate reports for different time periods.
 
+
+## Application Screenshots
+
+### 1. Login Page
+![Login Page](screenshots/login.webp)
+
+### 2. Registration Page
+![Registration Page](screenshots/register.webp)
+
+### 3. Forgot Password
+![Forgot Password](screenshots/forgot-password.webp)
+
+### 4. Dashboard Overview
+![Dashboard](screenshots/dashboard-overview.webp)
+
+### 5. Add Reading and Reading History
+![Add Reading and History](screenshots/add-reading-and-history.webp)
+
+### 6. Reports Generator
+![Reports Generator](screenshots/reports-generator.webp)
+
+### 7. Generated Daily Report
+![Daily Report](screenshots/daily-report.webp)
+
+
 ## Author
 
 Developed as a Full-Stack Web Application Project.
